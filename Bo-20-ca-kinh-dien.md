@@ -4,7 +4,7 @@
 
 ## Vì sao cần bộ ca này?
 
-Giám khảo không có thời gian đọc 2.000 dòng dữ liệu mô phỏng. Nhưng họ sẽ hỏi: *"Hệ thống có xử lý đúng các ca kinh điển trong sách y khoa không?"*
+Đo accuracy trung bình trên 2.000 ca mô phỏng không trả lời được câu hỏi: *"Hệ thống có xử lý đúng các ca kinh điển trong sách y khoa không?"*
 
 Mỗi ca là một **bài học y khoa nổi tiếng** — tình huống mà người mới thường đánh giá sai. Bộ này kiểm tra kiểu **clinical validation**, khác với đo accuracy trung bình trên tập test. Điểm mấu chốt: **các ca này KHÔNG sinh ra từ quy tắc của học sinh**, nên chúng kiểm tra mô hình thật sự.
 
@@ -45,6 +45,6 @@ TEN_BAC_SI_DUYET = ""     # tên thật, nơi công tác
 NGAY_DUYET = ""           # YYYY-MM-DD
 ```
 
-Hàm `da_duyet_hop_le()` chỉ trả về `True` khi **cả hai**: `BS_DA_KY = True` **và** tên không rơi vào danh sách `TEN_GIA_MAU` (chặn trường hợp điền tạm "Nguyễn Văn A" rồi quên sửa — khi đó app sẽ hiển thị "đã được duyệt bởi Nguyễn Văn A", một khẳng định sai trước mặt giám khảo).
+Hàm `da_duyet_hop_le()` chỉ trả về `True` khi **cả hai**: `BS_DA_KY = True` **và** tên không rơi vào danh sách `TEN_GIA_MAU` (chặn trường hợp điền tạm "Nguyễn Văn A" rồi quên sửa — khi đó app sẽ hiển thị "đã được duyệt bởi Nguyễn Văn A", một khẳng định sai trước người dùng).
 
-Khi chưa ký, `huan_luyen.py` in cảnh báo và app hiển thị nhãn cảnh báo. Khi giám khảo hỏi *"ai bảo đó là đáp án đúng?"*, câu trả lời phải là **tờ giấy có chữ ký**, không phải "em tự nghĩ" hay "em hỏi AI".
+Khi chưa ký, `huan_luyen.py` in cảnh báo và app hiển thị nhãn cảnh báo — các nhãn "đáp án đúng" chỉ có giá trị chuyên môn khi có **chữ ký bác sĩ**.

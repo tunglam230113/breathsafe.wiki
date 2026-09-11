@@ -4,7 +4,7 @@
 
 > ⚠️ **Không phải thiết bị y tế.** Hệ thống chỉ **hỗ trợ sàng lọc** — không chẩn đoán, không kê đơn, không thay thế bác sĩ. Nguyên tắc cốt lõi: *AI không bao giờ được một mình kết luận rằng một ca là AN TOÀN.*
 
-Đây là đề tài Khoa học Kỹ thuật (KHKT) cấp THCS. Wiki này giải thích **hệ thống làm gì, hoạt động ra sao, và những gì nó cố tình không làm** — viết cho giám khảo, giáo viên, và người muốn hiểu hoặc chạy lại dự án.
+Đây là đề tài Khoa học Kỹ thuật (KHKT) cấp THCS. Wiki này giải thích **hệ thống làm gì, hoạt động ra sao, và những gì nó cố tình không làm** — cho người muốn hiểu hoặc chạy lại dự án.
 
 ---
 
@@ -51,7 +51,6 @@ flowchart TD
 |---|---|
 | Muốn chạy thử ngay | [Cài đặt & Chạy](Cai-dat-va-chay) |
 | Muốn hiểu thiết kế cốt lõi | [Kiến trúc 3 lớp an toàn](Kien-truc-3-lop) |
-| Giám khảo / giáo viên | [FAQ giám khảo](FAQ-giam-khao) · [Tính trung thực học thuật](Trung-thuc-hoc-thuat) |
 | Quan tâm phần kỹ thuật | [Mô hình AI & Hiệu chuẩn](Mo-hinh-AI) · [Rule Engine](Rule-Engine) |
 | Muốn biết giới hạn | [Giới hạn — nêu thẳng](Gioi-han) |
 

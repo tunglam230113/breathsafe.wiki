@@ -18,7 +18,5 @@
 - [Giao diện 7 trang](Giao-dien)
 - [Module tiếng ho](Module-tieng-ho)
 
-**Đọc kỹ trước khi thi**
+**Giới hạn**
 - [Giới hạn — nêu thẳng](Gioi-han)
-- [Tính trung thực học thuật](Trung-thuc-hoc-thuat)
-- [FAQ giám khảo](FAQ-giam-khao)

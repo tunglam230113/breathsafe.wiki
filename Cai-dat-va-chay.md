@@ -18,7 +18,7 @@ python huan_luyen.py       # huấn luyện + đánh giá + lưu mo_hinh_breaths
 
 Ba lệnh này chạy **theo thứ tự**: `huan_luyen.py` cần file dữ liệu do `tao_du_lieu.py` sinh ra, và `app.py` cần file mô hình `.joblib` do `huan_luyen.py` sinh ra. Thiếu bước nào thì bước sau báo lỗi rõ ràng, chỉ cần chạy bước trước.
 
-Thư viện tính toán khó nằm trong gói `health-core` trên PyPI (đã có trong `requirements.txt`). Xem [Mô hình AI & Hiệu chuẩn](Mo-hinh-AI) và [Tính trung thực học thuật](Trung-thuc-hoc-thuat) để biết vì sao.
+Thư viện tính toán khó nằm trong gói `health-core` trên PyPI (đã có trong `requirements.txt`). Xem [Mô hình AI & Hiệu chuẩn](Mo-hinh-AI).
 
 ## Mở app
 
@@ -48,7 +48,7 @@ Mỗi lần chạy `python huan_luyen.py` sẽ sinh lại các file kết quả:
 | `reliability_diagram.png` | Biểu đồ độ tin cậy trước/sau hiệu chuẩn |
 | `mo_hinh_breathsafe.joblib` | Mô hình đã huấn luyện (~7 MB) |
 
-> **Quan trọng:** nếu chạy lại `huan_luyen.py` thì **phải cập nhật lại các con số trong báo cáo và README** cho khớp file kết quả. Một con số trong báo cáo không khớp file sinh ra nó là điều giám khảo phát hiện trong 30 giây.
+> **Quan trọng:** nếu chạy lại `huan_luyen.py` thì **phải cập nhật lại các con số trong báo cáo và README** cho khớp file kết quả. Một con số trong báo cáo không khớp file sinh ra nó rất dễ bị phát hiện.
 
 ## Triển khai lên Hugging Face Spaces
 

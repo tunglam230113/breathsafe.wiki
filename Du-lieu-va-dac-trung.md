@@ -32,7 +32,7 @@ Dữ liệu có thu thập giới tính để **phân tích**, nhưng mô hình 
 
 ## ⚠️ Giới hạn lớn nhất: đây là dữ liệu mô phỏng
 
-> Học sinh viết quy tắc sinh nhãn, rồi mô hình học từ chính nhãn đó. Nên điểm cao trên tập test chỉ chứng minh mô hình **học thuộc được quy tắc**, KHÔNG chứng minh nó đúng về y khoa. Đây là **lập luận vòng tròn** — và giám khảo sẽ hỏi.
+> Học sinh viết quy tắc sinh nhãn, rồi mô hình học từ chính nhãn đó. Nên điểm cao trên tập test chỉ chứng minh mô hình **học thuộc được quy tắc**, KHÔNG chứng minh nó đúng về y khoa. Đây là **lập luận vòng tròn**.
 
 Vì vậy dự án có **hai kiểm chứng độc lập**, không sinh ra từ quy tắc của học sinh:
 1. **[Bộ 20 ca kinh điển](Bo-20-ca-kinh-dien)** do bác sĩ duyệt.

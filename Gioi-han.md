@@ -1,6 +1,6 @@
 # Giới hạn — nêu thẳng
 
-Nêu thẳng giới hạn là một phần của tính trung thực khoa học. Giám khảo đánh giá cao đề tài biết rõ mình yếu ở đâu hơn đề tài giấu.
+Nêu thẳng giới hạn là một phần của tính trung thực khoa học — biết rõ mình yếu ở đâu tốt hơn là giấu.
 
 1. **Dữ liệu là mô phỏng, không phải bệnh nhân thật.** Đây là giới hạn lớn nhất. Học sinh viết quy tắc sinh nhãn, rồi mô hình học từ nhãn đó — nên điểm cao trên tập test chỉ chứng minh mô hình *học thuộc được quy tắc*, KHÔNG chứng minh nó đúng về y khoa (lập luận vòng tròn). Vì vậy có hai kiểm chứng độc lập: [bộ 20 ca kinh điển](Bo-20-ca-kinh-dien) do bác sĩ duyệt, và đối chứng dataset công khai.
 
@@ -22,13 +22,3 @@ Nêu thẳng giới hạn là một phần của tính trung thực khoa học. 
 | **TC18** — lao kê | Sốt kéo dài 21 ngày nhưng dấu hiệu hô hấp nhẹ, không trúng ngưỡng cấp tính nào. |
 
 Cả hai được giữ nguyên trong bộ ca **cố tình** — để cho thấy hệ thống có điểm mù thật, và điểm mù đó nằm ở chỗ *"triệu chứng sinh tồn bình thường không có nghĩa là an toàn"*.
-
-## Checklist bắt buộc trước khi đem đi thi
-
-- [ ] Bác sĩ duyệt và **ký** bộ quy tắc trong `quy_tac.py`
-- [ ] Bác sĩ duyệt và **ký** bộ 20 ca trong `ca_kinh_dien.py`, rồi đổi `BS_DA_KY = True`
-- [ ] Đối chứng với ít nhất 1 dataset công khai (Kaggle / Coswara / COUGHVID)
-- [ ] Thu mẫu âm thanh ho **có phiếu đồng ý**
-- [ ] Phỏng vấn 3 nhân viên y tế, ghi biên bản
-
-> Không có chữ ký bác sĩ, các nhãn "đáp án đúng" chỉ là ý kiến của học sinh.

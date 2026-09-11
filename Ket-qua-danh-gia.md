@@ -24,13 +24,13 @@
 
 > **Đọc cột `Recall (Cao)` trước tiên** — đó là chỉ số quan trọng nhất (tỉ lệ bắt được ca nguy hiểm). Accuracy chỉ để tham khảo: một mô hình luôn nói "Thấp" vẫn đạt ~50%.
 
-## Hai câu giám khảo chắc chắn hỏi
+## Cách đọc bảng
 
-**"Vì sao HỆ THỐNG ĐẦY ĐỦ có Accuracy/F1 THẤP HƠN chỉ dùng AI?"**
+**Vì sao HỆ THỐNG ĐẦY ĐỦ có Accuracy/F1 thấp hơn chỉ dùng AI?**
 
 Vì Rule Engine cố tình đẩy nhiều ca lên mức Cao. Nó **đánh đổi**: bắt được nhiều ca nguy hiểm hơn (Recall 0.917 → **0.967**) nhưng báo động giả nhiều hơn (Accuracy 0.903 → 0.783). Đây là **lựa chọn có chủ ý**, không phải lỗi. Bỏ sót một ca viêm phổi nặng có thể khiến một người chết; một báo động giả chỉ tốn của nhân viên y tế vài phút xem lại. Đề tài **tối ưu Recall, không tối ưu Accuracy**.
 
-**"Vì sao cột ECE của Rule Engine và Hệ thống đầy đủ để trống?"**
+**Vì sao cột ECE của Rule Engine và Hệ thống đầy đủ để trống?**
 
 Vì hai mô hình đó **không đưa ra xác suất**. Khi Rule Engine kết luận "SpO2 = 88% kèm khó thở là nguy hiểm", đó là một quyết định y khoa dứt khoát, không phải con số xác suất — nên không có gì để hiệu chuẩn. ECE chỉ có ý nghĩa với phần AI, và phần đó đã đạt mục tiêu (< 0.05).
 

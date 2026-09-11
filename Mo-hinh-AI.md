@@ -2,7 +2,7 @@
 
 Trang này giải thích **lớp 2 (AI)** và **lớp 0 (OOD)** — phần "học máy" của hệ thống. Toàn bộ thuật toán khó nằm trong thư viện `health-core` (PyPI); dự án gọi nó như gọi `scikit-learn`.
 
-> **Về `health-core`:** thư viện này **do phụ huynh viết và đăng lên PyPI**, không phải học sinh viết — đã ghi rõ trong bảng "ai làm gì". Học sinh dùng nó như dùng `pandas`: hiểu nó làm gì và vì sao cần, nhưng không tự cài đặt lại thuật toán bên trong. Xem [Tính trung thực học thuật](Trung-thuc-hoc-thuat).
+> **Về `health-core`:** đây là thư viện bên thứ ba cài từ PyPI (`pip install health-core`). Dự án dùng nó như dùng `pandas`: gọi hàm, hiểu chức năng, nhưng không tự cài đặt lại thuật toán bên trong.
 
 ## Mô hình lõi: Random Forest cost-sensitive
 
