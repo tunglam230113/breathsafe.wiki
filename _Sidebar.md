@@ -19,4 +19,4 @@
 - [Module tiếng ho](Module-tieng-ho)
 
 **Giới hạn**
-- [Giới hạn — nêu thẳng](Gioi-han)
+- [Giới hạn](Gioi-han)
