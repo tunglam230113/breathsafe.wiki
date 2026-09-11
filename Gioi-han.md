@@ -1,4 +1,4 @@
-# Giới hạn — nêu thẳng
+# Giới hạn
 
 Nêu thẳng giới hạn là một phần của tính trung thực khoa học — biết rõ mình yếu ở đâu tốt hơn là giấu.
 
